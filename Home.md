@@ -11,3 +11,6 @@ Welcome to the new wiki!
 
 
 ![](https://i.pinimg.com/736x/ff/1b/bf/ff1bbffc7465d6799b47f1686a424d86.jpg)
+
+| Ячейка | Ячейка |
+|--------|--------|
